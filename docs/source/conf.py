@@ -80,6 +80,7 @@ IMPLEMENTATION_DUNDERS = frozenset(
         '__annotations_cache__',
         '__dict__',
         '__module__',
+        '__subclasshook__',
         '__weakref__',
     }
 )
