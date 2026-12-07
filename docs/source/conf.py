@@ -51,10 +51,13 @@ rst_epilog = f"""
 
 extensions = [
     'sphinx.ext.autodoc',
+    'sphinx.ext.graphviz',
     'sphinx.ext.intersphinx',
 ]
 
 templates_path = ['_templates']
+
+graphviz_output_format = 'svg'
 
 intersphinx_mapping = {
     'python': ('https://docs.python.org/3', None),
